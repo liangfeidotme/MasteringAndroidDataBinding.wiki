@@ -1,0 +1,1 @@
+介绍在 Adapter 中如何使用 Data Binding 
